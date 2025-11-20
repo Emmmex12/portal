@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login Portal</title>
+    <link rel="shortcut icon" href="./Tpi-Student-Portal.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <img src="./Tpi-Student-Portal.jpg" alt="#">
+        <div class="heading">Student Portal </div>
+        <form class="form">
+            <div class="input-field">
+                <input type="text" required autocomplete="off" id="name">
+                <label for="username">Matric No.</label>
+            </div>
+            <div class="input-field password-field">
+                <input type="password" required autocomplete="off" id="password">
+                <label for="password">Password</label>
+
+                <span class="toggle-password" onclick="togglePassword()">
+                    👁️
+                </span>
+            </div>
+
+            <div class="checkbox">
+                <input type="checkbox">
+                <span>Remember me</span>
+            </div>
+            <div class="btn-container">
+                <button class="btn" id="Submit" type="submit">Submit</a></button>
+                <div class="acc-test">
+                    New here?
+                    <span style="color: #0000ff; cursor: pointer;">
+                        <a href="./signup.html">Create Account</a></span>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
